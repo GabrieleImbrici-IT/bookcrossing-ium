@@ -17,6 +17,7 @@ Repository del progetto per il corso di **Interazione Uomo-Macchina (IUM)** – 
 * Cosimo Damiano Guanti
 * Nicola Cialdella
 * Onofrio de Robertis
+* Marco Di Paola
 
 ## Diritti d'Autore
 **Copyright © 2026 Gabriele Imbrici e collaboratori. Tutti i diritti riservati.**
